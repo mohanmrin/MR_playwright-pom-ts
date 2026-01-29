@@ -1,0 +1,5 @@
+{"timestamp":"2026-01-27T08:04:50.665Z","level":"info","logger":"GlobalSetup","message":"Starting global setup for execution: 20260127-080450-puiz1o","data":{}}
+{"timestamp":"2026-01-27T08:04:50.668Z","level":"info","logger":"GlobalSetup","message":"Global setup completed","data":{}}
+{"timestamp":"2026-01-27T08:04:50.736Z","level":"info","logger":"GlobalTeardown","message":"Starting global teardown for execution: 20260127-080450-puiz1o","data":{}}
+{"timestamp":"2026-01-27T08:04:50.737Z","level":"info","logger":"GlobalTeardown","message":"Global teardown completed for execution: 20260127-080450-puiz1o","data":{}}
+{"timestamp":"2026-01-27T08:04:50.738Z","level":"info","logger":"GlobalTeardown","message":"Log file location: logs/execution-20260127-080450-puiz1o.log","data":{}}

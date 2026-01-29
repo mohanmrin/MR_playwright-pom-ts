@@ -1,0 +1,4 @@
+[2026-01-27T09:49:30.751Z] INFO  [HomePage] Navigating to: /todomvc/#/
+[2026-01-27T09:49:30.940Z] DEBUG [HomePage] Page loaded
+[2026-01-27T09:49:30.941Z] INFO  [HomePage] Adding todo: Button test
+[2026-01-27T09:49:30.992Z] INFO  [HomePage] Completing todo: Button test

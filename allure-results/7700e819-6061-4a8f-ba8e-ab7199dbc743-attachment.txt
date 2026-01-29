@@ -1,0 +1,3 @@
+[2026-01-27T09:49:34.173Z] INFO  [HomePage] Navigating to: /todomvc/#/
+[2026-01-27T09:49:34.607Z] DEBUG [HomePage] Page loaded
+[2026-01-27T09:49:34.608Z] INFO  [HomePage] Adding todo: Contrast test

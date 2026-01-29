@@ -1,0 +1,224 @@
+import {defineConfig, devices} from '@playwright/test';
+import path from 'path';
+import dotenv from 'dotenv';
+
+// Load environment variables
+dotenv.config({path: path.resolve(__dirname, '.env')});
+
+// Environment configuration
+const BASE_URL = process.env.BASE_URL || 'https://demo.playwright.dev';
+
+/**
+ * Playwright Test Configuration
+ * Comprehensive setup demonstrating all major Playwright features
+ */
+export default defineConfig({
+    // Test directory
+    testDir: './tests',
+
+    // Test file pattern
+    testMatch: '**/*.spec.ts',
+
+    // Maximum time for a single test
+    timeout: 30 * 1000,
+
+    // Maximum time for expect() assertions
+    expect: {
+        timeout: 10 * 1000,
+        toHaveScreenshot: {
+            maxDiffPixels: 100,
+            threshold: 0.2,
+        },
+        toMatchSnapshot: {
+            maxDiffPixelRatio: 0.1,
+        },
+    },
+
+    // Run tests in parallel
+    fullyParallel: true,
+
+    // Fail the build on CI if test.only is present
+    forbidOnly: !!process.env.CI,
+
+    // Retry failed tests
+    retries: process.env.CI ? 2 : 0,
+
+    // Number of parallel workers
+    workers: process.env.CI ? 2 : undefined,
+
+    // Reporter configuration
+    reporter: [
+        ['list'],
+        ['html', {outputFolder: 'playwright-report', open: "always"}],
+        ['json', {outputFile: 'test-results/results.json'}],
+        ['junit', {outputFile: 'test-results/junit.xml'}],
+        // Allure reporter with screenshot attachments
+        ['allure-playwright', {
+            outputFolder: 'allure-results',
+            detail: true,
+            suiteTitle: true,
+            environmentInfo: {
+                node_version: process.version,
+                os_platform: process.platform,
+                test_env: process.env.TEST_ENV || 'staging',
+            },
+        }],
+    ],
+
+    // Output directory for test artifacts
+    outputDir: 'test-results/',
+
+    // Global setup/teardown
+    globalSetup: require.resolve('./src/fixtures/global-setup.ts'),
+    globalTeardown: require.resolve('./src/fixtures/global-teardown.ts'),
+
+    // Shared settings for all projects
+    use: {
+        // Base URL for navigation
+        baseURL: BASE_URL,
+
+        // Collect trace on first retry (attached to Allure)
+        trace: 'on-first-retry',
+
+        // Capture screenshot on failure (auto-attached to Allure)
+        screenshot: 'on',
+
+        // Record video on failure (attached to Allure)
+        video: 'on-first-retry',
+
+        // Browser viewport
+        viewport: {width: 1280, height: 720},
+
+        // Ignore HTTPS errors
+        ignoreHTTPSErrors: true,
+
+        // Action timeout
+        actionTimeout: 15 * 1000,
+
+        // Navigation timeout
+        navigationTimeout: 30 * 1000,
+
+        // Locale and timezone
+        locale: 'en-US',
+        timezoneId: 'America/New_York',
+
+        // Geolocation (for location-based tests)
+        geolocation: {longitude: -73.935242, latitude: 40.730610},
+        permissions: ['geolocation'],
+
+        // Extra HTTP headers
+        extraHTTPHeaders: {
+            'Accept-Language': 'en-US,en;q=0.9',
+        },
+    },
+
+    // Project configurations for different browsers and devices
+    projects: [
+        // Authentication setup project
+        {
+            name: 'auth-setup',
+            testMatch: /.*\.setup\.ts/,
+            use: {...devices['Desktop Chrome']},
+        },
+
+        // Desktop Browsers
+        {
+            name: 'chromium',
+            use: {
+                ...devices['Desktop Chrome'],
+                storageState: '.auth/user.json',
+            },
+            dependencies: ['auth-setup'],
+        },
+        {
+            name: 'firefox',
+            use: {
+                ...devices['Desktop Firefox'],
+                storageState: '.auth/user.json',
+            },
+            dependencies: ['auth-setup'],
+        },
+        {
+            name: 'webkit',
+            use: {
+                ...devices['Desktop Safari'],
+                storageState: '.auth/user.json',
+            },
+            dependencies: ['auth-setup'],
+        },
+
+        // Mobile Devices
+        {
+            name: 'mobile-chrome',
+            use: {
+                ...devices['Pixel 5'],
+                storageState: '.auth/user.json',
+            },
+            dependencies: ['auth-setup'],
+        },
+        {
+            name: 'mobile-safari',
+            use: {
+                ...devices['iPhone 12'],
+                storageState: '.auth/user.json',
+            },
+            dependencies: ['auth-setup'],
+        },
+
+        // Tablet Devices
+        {
+            name: 'tablet',
+            use: {
+                ...devices['iPad Pro 11'],
+                storageState: '.auth/user.json',
+            },
+            dependencies: ['auth-setup'],
+        },
+
+        // API Testing (no browser needed for pure API tests)
+        {
+            name: 'api',
+            testMatch: /.*api.*\.spec\.ts/,
+            use: {
+                baseURL: process.env.API_URL || 'https://jsonplaceholder.typicode.com',
+            },
+        },
+
+        // Visual Regression Tests
+        {
+            name: 'visual',
+            testMatch: /.*visual.*\.spec\.ts/,
+            use: {
+                ...devices['Desktop Chrome'],
+                // Consistent viewport for visual tests
+                viewport: {width: 1920, height: 1080},
+            },
+        },
+
+        // Accessibility Tests
+        {
+            name: 'accessibility',
+            testMatch: /.*a11y.*\.spec\.ts/,
+            use: {...devices['Desktop Chrome']},
+        },
+
+        // AI Agent Tests
+        {
+            name: 'ai-agents',
+            testDir: './tests/ai-agents',
+            use: {
+                ...devices['Desktop Chrome'],
+                // AI agent tests don't require authentication
+            },
+        },
+    ],
+
+    // Web server configuration (optional - for local development)
+    // webServer: {
+    //   command: 'npm run start',
+    //   url: 'http://localhost:3000',
+    //   reuseExistingServer: !process.env.CI,
+    //   timeout: 120 * 1000,
+    // },
+});
+

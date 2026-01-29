@@ -1,0 +1,3 @@
+[2026-01-27T09:49:29.467Z] INFO  [HomePage] Navigating to: /todomvc/#/
+[2026-01-27T09:49:30.569Z] DEBUG [HomePage] Page loaded
+[2026-01-27T09:49:30.569Z] INFO  [HomePage] Adding todo: Filter test

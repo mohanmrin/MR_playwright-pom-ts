@@ -1,0 +1,9 @@
+id,testName,todoTitle,todoDescription,shouldComplete,expectedCount,tags,enabled
+TODO-001,Add simple todo,Buy groceries,Get milk eggs and bread,false,1,smoke|add,true
+TODO-002,Add and complete todo,Walk the dog,Take Rex for a 30-minute walk,true,1,smoke|complete,true
+TODO-003,Add todo with special characters,Fix bug 123 - Users profile page,Fix the apostrophe and hash issues,false,1,regression|special-chars,true
+TODO-004,Add long todo title,This is a very long todo item that tests the maximum length of todo titles,Testing long text handling,false,1,regression|ui,true
+TODO-005,Add todo with numbers,Pay $500 electric bill by 15th,Monthly utility payment,true,1,smoke,true
+TODO-006,Add disabled test (should be skipped),This should not run,Disabled test case,false,0,disabled,false
+TODO-007,Add todo with emoji,Celebrate project launch,Party time!,true,1,regression|unicode,true
+

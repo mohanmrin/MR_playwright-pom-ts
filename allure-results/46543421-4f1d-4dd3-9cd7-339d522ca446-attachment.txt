@@ -1,0 +1,2 @@
+[2026-01-27T09:48:42.041Z] DEBUG [API] GET /invalid-endpoint
+[2026-01-27T09:48:42.093Z] DEBUG [API] Response: 404 Not Found

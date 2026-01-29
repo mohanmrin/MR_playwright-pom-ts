@@ -1,0 +1,3 @@
+[2026-01-27T09:50:02.186Z] INFO  [HomePage] Navigating to: /todomvc/#/
+[2026-01-27T09:50:04.091Z] DEBUG [HomePage] Page loaded
+[2026-01-27T09:50:04.092Z] INFO  [HomePage] Adding todo: Learn Playwright Test Agents

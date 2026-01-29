@@ -1,0 +1,338 @@
+{"timestamp":"2026-01-27T09:48:34.800Z","level":"info","logger":"GlobalSetup","message":"Starting global setup...","data":{}}
+{"timestamp":"2026-01-27T09:48:34.803Z","level":"info","logger":"GlobalSetup","message":"Global setup completed","data":{}}
+{"timestamp":"2026-01-27T09:48:39.900Z","level":"debug","logger":"API","message":"GET /posts/1","data":{}}
+{"timestamp":"2026-01-27T09:48:39.921Z","level":"debug","logger":"API","message":"GET /posts","data":{}}
+{"timestamp":"2026-01-27T09:48:40.436Z","level":"debug","logger":"API","message":"Response: 200 OK","data":{}}
+{"timestamp":"2026-01-27T09:48:40.437Z","level":"debug","logger":"API","message":"Response: 200 OK","data":{}}
+{"timestamp":"2026-01-27T09:48:40.471Z","level":"debug","logger":"API","message":"GET /posts/99999","data":{}}
+{"timestamp":"2026-01-27T09:48:40.522Z","level":"debug","logger":"API","message":"Response: 404 Not Found","data":{}}
+{"timestamp":"2026-01-27T09:48:40.540Z","level":"debug","logger":"API","message":"GET /posts/1/comments","data":{}}
+{"timestamp":"2026-01-27T09:48:40.541Z","level":"debug","logger":"API","message":"POST /posts","data":{}}
+{"timestamp":"2026-01-27T09:48:40.597Z","level":"debug","logger":"API","message":"Response: 200 OK","data":{}}
+{"timestamp":"2026-01-27T09:48:41.226Z","level":"debug","logger":"API","message":"Response: 201 Created","data":{}}
+{"timestamp":"2026-01-27T09:48:41.247Z","level":"debug","logger":"API","message":"PUT /posts/1","data":{}}
+{"timestamp":"2026-01-27T09:48:41.343Z","level":"debug","logger":"API","message":"PATCH /posts/1","data":{}}
+{"timestamp":"2026-01-27T09:48:41.613Z","level":"debug","logger":"API","message":"Response: 200 OK","data":{}}
+{"timestamp":"2026-01-27T09:48:41.630Z","level":"debug","logger":"API","message":"DELETE /posts/1","data":{}}
+{"timestamp":"2026-01-27T09:48:41.903Z","level":"debug","logger":"API","message":"Response: 200 OK","data":{}}
+{"timestamp":"2026-01-27T09:48:41.951Z","level":"debug","logger":"API","message":"Response: 200 OK","data":{}}
+{"timestamp":"2026-01-27T09:48:41.966Z","level":"debug","logger":"API","message":"GET /posts/1","data":{}}
+{"timestamp":"2026-01-27T09:48:42.015Z","level":"debug","logger":"API","message":"Response: 200 OK","data":{}}
+{"timestamp":"2026-01-27T09:48:42.041Z","level":"debug","logger":"API","message":"GET /invalid-endpoint","data":{}}
+{"timestamp":"2026-01-27T09:48:42.093Z","level":"debug","logger":"API","message":"Response: 404 Not Found","data":{}}
+{"timestamp":"2026-01-27T09:48:49.355Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:48:49.546Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:48:50.089Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:48:50.090Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 1","data":{}}
+{"timestamp":"2026-01-27T09:48:50.183Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:48:50.244Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 2","data":{}}
+{"timestamp":"2026-01-27T09:48:50.274Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 3","data":{}}
+{"timestamp":"2026-01-27T09:48:50.626Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:48:50.732Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:48:51.550Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:48:51.552Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 1","data":{}}
+{"timestamp":"2026-01-27T09:48:51.648Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 2","data":{}}
+{"timestamp":"2026-01-27T09:48:51.690Z","level":"info","logger":"HomePage","message":"Completing todo: Todo 1","data":{}}
+{"timestamp":"2026-01-27T09:48:52.187Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:48:52.932Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:48:53.203Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:48:53.384Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:48:53.385Z","level":"info","logger":"HomePage","message":"Adding todo: Active","data":{}}
+{"timestamp":"2026-01-27T09:48:53.447Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:48:53.448Z","level":"info","logger":"HomePage","message":"Adding todo: Completed","data":{}}
+{"timestamp":"2026-01-27T09:48:53.448Z","level":"info","logger":"HomePage","message":"Adding todo: Screenshot todo","data":{}}
+{"timestamp":"2026-01-27T09:48:53.478Z","level":"info","logger":"HomePage","message":"Completing todo: Completed","data":{}}
+{"timestamp":"2026-01-27T09:48:53.815Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:48:54.110Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:48:54.898Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:48:54.899Z","level":"info","logger":"HomePage","message":"Adding todo: Completed item","data":{}}
+{"timestamp":"2026-01-27T09:48:54.950Z","level":"info","logger":"HomePage","message":"Completing todo: Completed item","data":{}}
+{"timestamp":"2026-01-27T09:48:55.247Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:48:55.531Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:48:55.532Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 1","data":{}}
+{"timestamp":"2026-01-27T09:48:55.591Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 2","data":{}}
+{"timestamp":"2026-01-27T09:48:55.869Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:48:57.137Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:48:57.138Z","level":"info","logger":"HomePage","message":"Adding todo: Dynamic content","data":{}}
+{"timestamp":"2026-01-27T09:48:57.544Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:48:57.706Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:48:57.706Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 1","data":{}}
+{"timestamp":"2026-01-27T09:48:57.759Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 2","data":{}}
+{"timestamp":"2026-01-27T09:48:57.777Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 3","data":{}}
+{"timestamp":"2026-01-27T09:48:57.808Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 4","data":{}}
+{"timestamp":"2026-01-27T09:48:57.829Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 5","data":{}}
+{"timestamp":"2026-01-27T09:48:58.255Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:48:58.981Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:48:58.982Z","level":"info","logger":"HomePage","message":"Adding todo: Animated todo","data":{}}
+{"timestamp":"2026-01-27T09:48:59.414Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:48:59.705Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:48:59.706Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 1","data":{}}
+{"timestamp":"2026-01-27T09:48:59.756Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 2","data":{}}
+{"timestamp":"2026-01-27T09:48:59.979Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:00.236Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:00.237Z","level":"info","logger":"HomePage","message":"Adding todo: Threshold test","data":{}}
+{"timestamp":"2026-01-27T09:49:00.289Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:00.294Z","level":"info","logger":"HomePage","message":"Adding todo: Mobile todo 1","data":{}}
+{"timestamp":"2026-01-27T09:49:00.355Z","level":"info","logger":"HomePage","message":"Adding todo: Mobile todo 2","data":{}}
+{"timestamp":"2026-01-27T09:49:00.540Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:00.689Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:01.129Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:01.132Z","level":"info","logger":"HomePage","message":"Adding todo: Tablet todo 1","data":{}}
+{"timestamp":"2026-01-27T09:49:01.187Z","level":"info","logger":"HomePage","message":"Adding todo: Tablet todo 2","data":{}}
+{"timestamp":"2026-01-27T09:49:01.406Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:01.495Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:01.499Z","level":"info","logger":"HomePage","message":"Adding todo: Desktop todo 1","data":{}}
+{"timestamp":"2026-01-27T09:49:01.556Z","level":"info","logger":"HomePage","message":"Adding todo: Desktop todo 2","data":{}}
+{"timestamp":"2026-01-27T09:49:01.900Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:01.902Z","level":"info","logger":"HomePage","message":"Adding todo: Dark mode todo","data":{}}
+{"timestamp":"2026-01-27T09:49:01.964Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:02.886Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:02.890Z","level":"info","logger":"HomePage","message":"Adding todo: Light mode todo","data":{}}
+{"timestamp":"2026-01-27T09:49:03.548Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:04.122Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:04.577Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:05.951Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:05.952Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 1","data":{}}
+{"timestamp":"2026-01-27T09:49:06.042Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 2","data":{}}
+{"timestamp":"2026-01-27T09:49:06.065Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 3","data":{}}
+{"timestamp":"2026-01-27T09:49:06.160Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:06.918Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:08.129Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:08.683Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:08.684Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 1","data":{}}
+{"timestamp":"2026-01-27T09:49:08.832Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 2","data":{}}
+{"timestamp":"2026-01-27T09:49:08.888Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 3","data":{}}
+{"timestamp":"2026-01-27T09:49:09.558Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:10.257Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:11.478Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:11.722Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:11.723Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 1","data":{}}
+{"timestamp":"2026-01-27T09:49:11.809Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 2","data":{}}
+{"timestamp":"2026-01-27T09:49:11.834Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 3","data":{}}
+{"timestamp":"2026-01-27T09:49:12.218Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:12.511Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:12.513Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 1","data":{}}
+{"timestamp":"2026-01-27T09:49:12.603Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 2","data":{}}
+{"timestamp":"2026-01-27T09:49:12.630Z","level":"info","logger":"HomePage","message":"Completing todo: Todo 1","data":{}}
+{"timestamp":"2026-01-27T09:49:13.813Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:14.297Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:14.298Z","level":"info","logger":"HomePage","message":"Adding todo: Accessible todo","data":{}}
+{"timestamp":"2026-01-27T09:49:14.521Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:15.312Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:15.313Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 1","data":{}}
+{"timestamp":"2026-01-27T09:49:15.410Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 2","data":{}}
+{"timestamp":"2026-01-27T09:49:15.451Z","level":"info","logger":"HomePage","message":"Completing todo: Todo 1","data":{}}
+{"timestamp":"2026-01-27T09:49:16.313Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:18.311Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:18.840Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:18.841Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 1","data":{}}
+{"timestamp":"2026-01-27T09:49:18.940Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 2","data":{}}
+{"timestamp":"2026-01-27T09:49:18.970Z","level":"info","logger":"HomePage","message":"Completing todo: Todo 1","data":{}}
+{"timestamp":"2026-01-27T09:49:19.055Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:19.057Z","level":"info","logger":"HomePage","message":"Adding todo: Accessible todo","data":{}}
+{"timestamp":"2026-01-27T09:49:21.107Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:21.627Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:21.849Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:21.850Z","level":"info","logger":"HomePage","message":"Adding todo: Test todo","data":{}}
+{"timestamp":"2026-01-27T09:49:22.157Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:22.159Z","level":"info","logger":"HomePage","message":"Adding todo: Accessible todo","data":{}}
+{"timestamp":"2026-01-27T09:49:23.858Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:24.186Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:24.220Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:24.222Z","level":"info","logger":"HomePage","message":"Adding todo: Test todo","data":{}}
+{"timestamp":"2026-01-27T09:49:24.680Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:24.882Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:25.464Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:25.465Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 1","data":{}}
+{"timestamp":"2026-01-27T09:49:25.536Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 2","data":{}}
+{"timestamp":"2026-01-27T09:49:25.712Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:26.164Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:26.165Z","level":"info","logger":"HomePage","message":"Adding todo: Keyboard toggle","data":{}}
+{"timestamp":"2026-01-27T09:49:26.379Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:26.517Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:26.600Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:26.756Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:26.942Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:26.943Z","level":"info","logger":"HomePage","message":"Adding todo: Test todo","data":{}}
+{"timestamp":"2026-01-27T09:49:27.214Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:27.215Z","level":"info","logger":"HomePage","message":"Adding todo: Original text","data":{}}
+{"timestamp":"2026-01-27T09:49:27.508Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:28.651Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:28.796Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:28.797Z","level":"info","logger":"HomePage","message":"Adding todo: ARIA test","data":{}}
+{"timestamp":"2026-01-27T09:49:28.952Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:29.262Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:29.263Z","level":"info","logger":"HomePage","message":"Adding todo: Item 1","data":{}}
+{"timestamp":"2026-01-27T09:49:29.318Z","level":"info","logger":"HomePage","message":"Adding todo: Item 2","data":{}}
+{"timestamp":"2026-01-27T09:49:29.467Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:29.469Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:29.618Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:30.127Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:30.129Z","level":"info","logger":"HomePage","message":"Adding todo: Contrast test","data":{}}
+{"timestamp":"2026-01-27T09:49:30.569Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:30.569Z","level":"info","logger":"HomePage","message":"Adding todo: Filter test","data":{}}
+{"timestamp":"2026-01-27T09:49:30.751Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:30.940Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:30.941Z","level":"info","logger":"HomePage","message":"Adding todo: Button test","data":{}}
+{"timestamp":"2026-01-27T09:49:30.992Z","level":"info","logger":"HomePage","message":"Completing todo: Button test","data":{}}
+{"timestamp":"2026-01-27T09:49:31.170Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:31.677Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:32.238Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:32.239Z","level":"info","logger":"HomePage","message":"Adding todo: Contrast test","data":{}}
+{"timestamp":"2026-01-27T09:49:34.173Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:34.607Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:34.608Z","level":"info","logger":"HomePage","message":"Adding todo: Contrast test","data":{}}
+{"timestamp":"2026-01-27T09:49:36.111Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:36.312Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:36.316Z","level":"info","logger":"HomePage","message":"Adding todo: Focus test","data":{}}
+{"timestamp":"2026-01-27T09:49:36.505Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:37.443Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:37.444Z","level":"info","logger":"HomePage","message":"Adding todo: Focus indicator test","data":{}}
+{"timestamp":"2026-01-27T09:49:38.554Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:39.245Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:39.277Z","level":"info","logger":"AI-Agent: capture accessibility snapshot of TodoMVC","message":"Captured accessibility snapshot","data":{"snapshotLength":440,"preview":"- text: This is just a demo of TodoMVC for testing, not the\n- link \"real TodoMVC app.\":\n  - /url: ht"}}
+{"timestamp":"2026-01-27T09:49:39.412Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:39.983Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:40.082Z","level":"info","logger":"AI-Agent: discover interactive elements on the page","message":"Discovered 4 interactive elements","data":{}}
+{"timestamp":"2026-01-27T09:49:40.083Z","level":"info","logger":"AI-Agent: discover interactive elements on the page","message":"Found: link - \"real TodoMVC app.\"","data":{"locator":"page.getByRole('link').nth(0)"}}
+{"timestamp":"2026-01-27T09:49:40.083Z","level":"info","logger":"AI-Agent: discover interactive elements on the page","message":"Found: link - \"Remo H. Jansen\"","data":{"locator":"page.getByRole('link').nth(1)"}}
+{"timestamp":"2026-01-27T09:49:40.084Z","level":"info","logger":"AI-Agent: discover interactive elements on the page","message":"Found: link - \"TodoMVC\"","data":{"locator":"page.getByRole('link').nth(2)"}}
+{"timestamp":"2026-01-27T09:49:40.084Z","level":"info","logger":"AI-Agent: discover interactive elements on the page","message":"Found: textbox - \"\"","data":{"locator":"page.getByRole('textbox').nth(0)"}}
+{"timestamp":"2026-01-27T09:49:40.191Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:40.388Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:40.528Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:40.775Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:40.777Z","level":"info","logger":"HomePage","message":"Adding todo: First task","data":{}}
+{"timestamp":"2026-01-27T09:49:40.841Z","level":"info","logger":"HomePage","message":"Adding todo: Second task","data":{}}
+{"timestamp":"2026-01-27T09:49:40.980Z","level":"info","logger":"AI-Agent: discover elements after adding todos","message":"Found 3 checkboxes after adding todos","data":{}}
+{"timestamp":"2026-01-27T09:49:41.089Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:41.696Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:42.283Z","level":"info","logger":"AI-Agent: analyze page state before and after actions","message":"Initial page state captured","data":{}}
+{"timestamp":"2026-01-27T09:49:42.284Z","level":"info","logger":"HomePage","message":"Adding todo: New task for analysis","data":{}}
+{"timestamp":"2026-01-27T09:49:42.441Z","level":"info","logger":"AI-Agent: analyze page state before and after actions","message":"New page state captured after adding todo","data":{}}
+{"timestamp":"2026-01-27T09:49:42.544Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:43.446Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:43.465Z","level":"info","logger":"HomePage","message":"Adding todo: Test visibility","data":{}}
+{"timestamp":"2026-01-27T09:49:43.635Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:46.177Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:46.177Z","level":"info","logger":"HomePage","message":"Adding todo: Sample todo item","data":{}}
+{"timestamp":"2026-01-27T09:49:46.340Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:49:46.777Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:49:46.777Z","level":"info","logger":"HomePage","message":"Adding todo: Dynamic task 1769507386777","data":{}}
+{"timestamp":"2026-01-27T09:49:59.675Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:50:00.703Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:50:00.704Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 1","data":{}}
+{"timestamp":"2026-01-27T09:50:00.756Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 2","data":{}}
+{"timestamp":"2026-01-27T09:50:00.776Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 3","data":{}}
+{"timestamp":"2026-01-27T09:50:01.807Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:50:01.808Z","level":"info","logger":"HomePage","message":"Adding todo: POM Task 1","data":{}}
+{"timestamp":"2026-01-27T09:50:01.925Z","level":"info","logger":"HomePage","message":"Adding todo: POM Task 2","data":{}}
+{"timestamp":"2026-01-27T09:50:01.952Z","level":"info","logger":"HomePage","message":"Completing todo: POM Task 1","data":{}}
+{"timestamp":"2026-01-27T09:50:01.975Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:50:02.186Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:50:02.191Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:50:02.344Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:50:02.701Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:50:02.702Z","level":"info","logger":"HomePage","message":"Adding todo: Complete this task","data":{}}
+{"timestamp":"2026-01-27T09:50:02.774Z","level":"info","logger":"HomePage","message":"Completing todo: Complete this task","data":{}}
+{"timestamp":"2026-01-27T09:50:02.944Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:50:03.300Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:50:03.301Z","level":"info","logger":"HomePage","message":"Adding todo: Active task","data":{}}
+{"timestamp":"2026-01-27T09:50:03.356Z","level":"info","logger":"HomePage","message":"Adding todo: Completed task","data":{}}
+{"timestamp":"2026-01-27T09:50:03.375Z","level":"info","logger":"HomePage","message":"Completing todo: Completed task","data":{}}
+{"timestamp":"2026-01-27T09:50:04.091Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:50:04.092Z","level":"info","logger":"HomePage","message":"Adding todo: Learn Playwright Test Agents","data":{}}
+{"timestamp":"2026-01-27T09:50:05.355Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:50:05.356Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:50:05.944Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:50:05.945Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 1","data":{}}
+{"timestamp":"2026-01-27T09:50:06.019Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 2","data":{}}
+{"timestamp":"2026-01-27T09:50:06.046Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 3","data":{}}
+{"timestamp":"2026-01-27T09:50:06.108Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:50:07.854Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:50:07.878Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:50:08.509Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:50:09.455Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:50:09.457Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 1","data":{}}
+{"timestamp":"2026-01-27T09:50:09.624Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 2","data":{}}
+{"timestamp":"2026-01-27T09:50:09.691Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 3","data":{}}
+{"timestamp":"2026-01-27T09:50:11.329Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:50:11.817Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:50:12.193Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:50:12.519Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:50:12.519Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 1","data":{}}
+{"timestamp":"2026-01-27T09:50:12.602Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 2","data":{}}
+{"timestamp":"2026-01-27T09:50:12.625Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 3","data":{}}
+{"timestamp":"2026-01-27T09:50:13.665Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:50:14.104Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:50:14.105Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 1","data":{}}
+{"timestamp":"2026-01-27T09:50:14.198Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 2","data":{}}
+{"timestamp":"2026-01-27T09:50:14.223Z","level":"info","logger":"HomePage","message":"Completing todo: Todo 1","data":{}}
+{"timestamp":"2026-01-27T09:50:14.515Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:50:14.885Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:50:14.886Z","level":"info","logger":"HomePage","message":"Adding todo: Accessible todo","data":{}}
+{"timestamp":"2026-01-27T09:50:16.041Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:50:16.674Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:50:16.743Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:50:16.744Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 1","data":{}}
+{"timestamp":"2026-01-27T09:50:16.860Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 2","data":{}}
+{"timestamp":"2026-01-27T09:50:16.904Z","level":"info","logger":"HomePage","message":"Completing todo: Todo 1","data":{}}
+{"timestamp":"2026-01-27T09:50:16.947Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:50:16.948Z","level":"info","logger":"HomePage","message":"Adding todo: Accessible todo","data":{}}
+{"timestamp":"2026-01-27T09:50:19.503Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:50:19.502Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:50:19.717Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:50:19.718Z","level":"info","logger":"HomePage","message":"Adding todo: Accessible todo","data":{}}
+{"timestamp":"2026-01-27T09:50:20.090Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:50:20.091Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 1","data":{}}
+{"timestamp":"2026-01-27T09:50:20.174Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 2","data":{}}
+{"timestamp":"2026-01-27T09:50:20.201Z","level":"info","logger":"HomePage","message":"Completing todo: Todo 1","data":{}}
+{"timestamp":"2026-01-27T09:50:21.494Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:50:21.981Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:50:22.180Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:50:22.181Z","level":"info","logger":"HomePage","message":"Adding todo: Test todo","data":{}}
+{"timestamp":"2026-01-27T09:50:22.426Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:50:22.595Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:50:23.294Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:50:23.295Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 1","data":{}}
+{"timestamp":"2026-01-27T09:50:23.355Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 2","data":{}}
+{"timestamp":"2026-01-27T09:50:23.534Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:50:23.833Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:50:23.835Z","level":"info","logger":"HomePage","message":"Adding todo: Keyboard toggle","data":{}}
+{"timestamp":"2026-01-27T09:50:23.934Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:50:24.071Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:50:24.543Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:50:24.695Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:50:24.915Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:50:24.916Z","level":"info","logger":"HomePage","message":"Adding todo: Test todo","data":{}}
+{"timestamp":"2026-01-27T09:50:25.255Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:50:25.256Z","level":"info","logger":"HomePage","message":"Adding todo: Original text","data":{}}
+{"timestamp":"2026-01-27T09:50:25.556Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:50:26.977Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:50:27.134Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:50:27.135Z","level":"info","logger":"HomePage","message":"Adding todo: ARIA test","data":{}}
+{"timestamp":"2026-01-27T09:50:27.306Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:50:27.562Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:50:27.682Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:50:27.918Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:50:27.919Z","level":"info","logger":"HomePage","message":"Adding todo: Item 1","data":{}}
+{"timestamp":"2026-01-27T09:50:27.984Z","level":"info","logger":"HomePage","message":"Adding todo: Item 2","data":{}}
+{"timestamp":"2026-01-27T09:50:28.029Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:50:28.030Z","level":"info","logger":"HomePage","message":"Adding todo: Test todo","data":{}}
+{"timestamp":"2026-01-27T09:50:28.135Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:50:28.950Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:50:28.951Z","level":"info","logger":"HomePage","message":"Adding todo: Filter test","data":{}}
+{"timestamp":"2026-01-27T09:50:29.130Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:50:29.664Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:50:29.895Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:50:29.896Z","level":"info","logger":"HomePage","message":"Adding todo: Contrast test","data":{}}
+{"timestamp":"2026-01-27T09:50:30.161Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:50:30.162Z","level":"info","logger":"HomePage","message":"Adding todo: Button test","data":{}}
+{"timestamp":"2026-01-27T09:50:30.237Z","level":"info","logger":"HomePage","message":"Completing todo: Button test","data":{}}
+{"timestamp":"2026-01-27T09:50:30.394Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:50:31.473Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}
+{"timestamp":"2026-01-27T09:50:31.520Z","level":"debug","logger":"HomePage","message":"Page loaded","data":{}}
+{"timestamp":"2026-01-27T09:50:31.521Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 1","data":{}}
+{"timestamp":"2026-01-27T09:50:31.568Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 2","data":{}}
+{"timestamp":"2026-01-27T09:50:31.584Z","level":"info","logger":"HomePage","message":"Adding todo: Todo 3","data":{}}
+{"timestamp":"2026-01-27T09:50:31.721Z","level":"info","logger":"HomePage","message":"Navigating to: /todomvc/#/","data":{}}

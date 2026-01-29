@@ -1,0 +1,2 @@
+[2026-01-27T09:48:52.187Z] INFO  [HomePage] Navigating to: /todomvc/#/
+[2026-01-27T09:48:52.932Z] DEBUG [HomePage] Page loaded

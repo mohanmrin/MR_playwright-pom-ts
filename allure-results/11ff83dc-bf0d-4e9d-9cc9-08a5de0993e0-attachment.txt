@@ -1,0 +1,5 @@
+[2026-01-27T09:49:12.218Z] INFO  [HomePage] Navigating to: /todomvc/#/
+[2026-01-27T09:49:12.511Z] DEBUG [HomePage] Page loaded
+[2026-01-27T09:49:12.513Z] INFO  [HomePage] Adding todo: Todo 1
+[2026-01-27T09:49:12.603Z] INFO  [HomePage] Adding todo: Todo 2
+[2026-01-27T09:49:12.630Z] INFO  [HomePage] Completing todo: Todo 1

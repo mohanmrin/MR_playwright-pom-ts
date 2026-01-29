@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json.schemastore.org/mcp-servers.json",
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@latest",
+        "--browser",
+        "chromium",
+        "--caps",
+        "core,testing"
+      ],
+      "env": {
+        "NODE_ENV": "test"
+      }
+    },
+    "playwright-headed": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@latest",
+        "--browser",
+        "chromium",
+        "--caps",
+        "core,testing,vision"
+      ],
+      "env": {
+        "NODE_ENV": "test"
+      }
+    },
+    "playwright-firefox": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@latest",
+        "--browser",
+        "firefox",
+        "--caps",
+        "core,testing"
+      ],
+      "env": {
+        "NODE_ENV": "test"
+      }
+    }
+  },
+  "servers": {
+    "playwright-test": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "playwright",
+        "run-test-mcp-server"
+      ]
+    }
+  }
+}

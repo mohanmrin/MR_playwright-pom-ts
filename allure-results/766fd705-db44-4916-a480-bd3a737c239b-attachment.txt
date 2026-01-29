@@ -1,0 +1,3 @@
+[2026-01-27T09:49:38.554Z] INFO  [HomePage] Navigating to: /todomvc/#/
+[2026-01-27T09:49:39.245Z] DEBUG [HomePage] Page loaded
+[2026-01-27T09:49:39.277Z] INFO  [AI-Agent: capture accessibility snapshot of TodoMVC] Captured accessibility snapshot {"snapshotLength":440,"preview":"- text: This is just a demo of TodoMVC for testing, not the\n- link \"real TodoMVC app.\":\n  - /url: ht"}

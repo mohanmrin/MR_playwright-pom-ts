@@ -1,0 +1,62 @@
+{
+  "users": {
+    "standard": {
+      "username": "testuser@example.com",
+      "password": "TestPassword123!",
+      "email": "testuser@example.com",
+      "firstName": "Test",
+      "lastName": "User",
+      "role": "user"
+    },
+    "admin": {
+      "username": "admin@example.com",
+      "password": "AdminPassword123!",
+      "email": "admin@example.com",
+      "firstName": "Admin",
+      "lastName": "User",
+      "role": "admin"
+    },
+    "guest": {
+      "username": "guest",
+      "password": "",
+      "role": "guest"
+    },
+    "locked": {
+      "username": "locked@example.com",
+      "password": "LockedPassword123!",
+      "email": "locked@example.com",
+      "firstName": "Locked",
+      "lastName": "User",
+      "role": "user",
+      "isLocked": true
+    },
+    "expired": {
+      "username": "expired@example.com",
+      "password": "ExpiredPassword123!",
+      "email": "expired@example.com",
+      "firstName": "Expired",
+      "lastName": "User",
+      "role": "user",
+      "isExpired": true
+    }
+  },
+  "invalidCredentials": {
+    "wrongPassword": {
+      "username": "testuser@example.com",
+      "password": "WrongPassword123!"
+    },
+    "wrongUsername": {
+      "username": "nonexistent@example.com",
+      "password": "TestPassword123!"
+    },
+    "emptyCredentials": {
+      "username": "",
+      "password": ""
+    },
+    "invalidEmail": {
+      "username": "invalid-email",
+      "password": "TestPassword123!"
+    }
+  }
+}
+

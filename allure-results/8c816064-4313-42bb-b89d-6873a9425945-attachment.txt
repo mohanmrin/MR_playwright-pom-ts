@@ -1,0 +1,3 @@
+[2026-01-27T09:49:01.964Z] INFO  [HomePage] Navigating to: /todomvc/#/
+[2026-01-27T09:49:02.886Z] DEBUG [HomePage] Page loaded
+[2026-01-27T09:49:02.890Z] INFO  [HomePage] Adding todo: Light mode todo

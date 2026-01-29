@@ -1,0 +1,5 @@
+{"timestamp":"2026-01-27T08:05:59.645Z","level":"info","logger":"GlobalSetup","message":"Starting global setup for execution: 20260127-080559-5vtizv","data":{}}
+{"timestamp":"2026-01-27T08:05:59.647Z","level":"info","logger":"GlobalSetup","message":"Global setup completed","data":{}}
+{"timestamp":"2026-01-27T08:05:59.668Z","level":"info","logger":"GlobalTeardown","message":"Starting global teardown for execution: 20260127-080559-5vtizv","data":{}}
+{"timestamp":"2026-01-27T08:05:59.668Z","level":"info","logger":"GlobalTeardown","message":"Global teardown completed for execution: 20260127-080559-5vtizv","data":{}}
+{"timestamp":"2026-01-27T08:05:59.672Z","level":"info","logger":"GlobalTeardown","message":"Log file location: logs/execution-20260127-080559-5vtizv.log","data":{}}

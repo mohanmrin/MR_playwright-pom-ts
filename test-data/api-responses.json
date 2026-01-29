@@ -1,0 +1,172 @@
+{
+  "posts": {
+    "success": {
+      "status": 200,
+      "data": [
+        {
+          "id": 1,
+          "title": "Post 1",
+          "body": "Content 1",
+          "userId": 1
+        },
+        {
+          "id": 2,
+          "title": "Post 2",
+          "body": "Content 2",
+          "userId": 1
+        },
+        {
+          "id": 3,
+          "title": "Post 3",
+          "body": "Content 3",
+          "userId": 2
+        }
+      ]
+    },
+    "single": {
+      "status": 200,
+      "data": {
+        "id": 1,
+        "title": "Post 1",
+        "body": "Content 1",
+        "userId": 1
+      }
+    },
+    "created": {
+      "status": 201,
+      "data": {
+        "id": 101,
+        "title": "New Post",
+        "body": "New Content",
+        "userId": 1
+      }
+    },
+    "notFound": {
+      "status": 404,
+      "error": "Post not found"
+    },
+    "serverError": {
+      "status": 500,
+      "error": "Internal server error"
+    }
+  },
+  "users": {
+    "success": {
+      "status": 200,
+      "data": [
+        {
+          "id": 1,
+          "name": "John Doe",
+          "email": "john@example.com"
+        },
+        {
+          "id": 2,
+          "name": "Jane Smith",
+          "email": "jane@example.com"
+        }
+      ]
+    },
+    "single": {
+      "status": 200,
+      "data": {
+        "id": 1,
+        "name": "John Doe",
+        "email": "john@example.com"
+      }
+    },
+    "unauthorized": {
+      "status": 401,
+      "error": "Unauthorized access"
+    },
+    "forbidden": {
+      "status": 403,
+      "error": "Access forbidden"
+    }
+  },
+  "comments": {
+    "success": {
+      "status": 200,
+      "data": [
+        {
+          "id": 1,
+          "postId": 1,
+          "name": "Comment 1",
+          "email": "user1@example.com",
+          "body": "Comment body 1"
+        },
+        {
+          "id": 2,
+          "postId": 1,
+          "name": "Comment 2",
+          "email": "user2@example.com",
+          "body": "Comment body 2"
+        }
+      ]
+    }
+  },
+  "validation": {
+    "missingField": {
+      "status": 400,
+      "error": "Validation failed",
+      "details": {
+        "title": "Title is required"
+      }
+    },
+    "invalidFormat": {
+      "status": 400,
+      "error": "Validation failed",
+      "details": {
+        "email": "Invalid email format"
+      }
+    }
+  },
+  "pagination": {
+    "page1": {
+      "status": 200,
+      "data": [
+        {
+          "id": 1,
+          "title": "Item 1"
+        },
+        {
+          "id": 2,
+          "title": "Item 2"
+        },
+        {
+          "id": 3,
+          "title": "Item 3"
+        }
+      ],
+      "meta": {
+        "page": 1,
+        "perPage": 3,
+        "total": 10,
+        "totalPages": 4
+      }
+    },
+    "page2": {
+      "status": 200,
+      "data": [
+        {
+          "id": 4,
+          "title": "Item 4"
+        },
+        {
+          "id": 5,
+          "title": "Item 5"
+        },
+        {
+          "id": 6,
+          "title": "Item 6"
+        }
+      ],
+      "meta": {
+        "page": 2,
+        "perPage": 3,
+        "total": 10,
+        "totalPages": 4
+      }
+    }
+  }
+}
+
